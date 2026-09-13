@@ -108,3 +108,7 @@ Ver carpeta `docs/` para arquitectura detallada:
 ## 📄 Licencia
 
 MIT © [jacxas](https://github.com/jacxas)
+
+---
+
+Última actualización: 2026-09-13
