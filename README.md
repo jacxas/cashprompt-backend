@@ -101,6 +101,45 @@ Docs interactivas: [http://localhost:8000/docs](http://localhost:8000/docs)
 
 Ver carpeta `docs/` para arquitectura detallada:
 
+## Producto actual del repositorio
+
+Este repositorio mantiene el contexto de **CashPrompt Backend** y además incluye un **blueprint técnico** para una plataforma local de IA en Linux.
+
+## Plataforma IA local (blueprint)
+
+- Ver propuesta detallada: `docs/LOCAL_LINUX_AI_STUDIO.md`
+
+- Arquitectura técnica de alto nivel: `docs/ARCHITECTURE_HIGH_LEVEL.md`
+
+- Diseño CLI y estructura de proyecto: `docs/CLI_COMMAND_TREE_AND_PROJECT_STRUCTURE.md`
+
+- Resumen técnico de decisiones: `docs/TECHNICAL_DECISION_SUMMARY.md`
+
+- Especificación técnica reorganizada: `docs/PRODUCT_TECHNICAL_SPEC_REWRITE.md`
+
+- Arquitectura implementable (alto nivel): `docs/ARCHITECTURE_IMPLEMENTABLE_HIGH_LEVEL.md`
+
+- Contrato implementable de CLI: `docs/CLI_IMPLEMENTATION_CONTRACT.md`
+
+- Política de conflictos de especificación: `docs/SPEC_CONFLICT_POLICY.md`
+
+- Implementación inicial de estructura de módulos: `docs/IMPLEMENTATION_NEXT_STEPS.md`
+
+- Evaluación del estado (OS vs plataforma): `docs/SYSTEM_STATUS_ASSESSMENT.md`
+
+
+- Plan MVP v0 y congelación de contrato: `docs/MVP_V0_IMPLEMENTATION_PLAN.md`
+- Contrato CLI v0: `docs/contracts/app_cli_contract_v0.md`
+- Esquema sidecar v0: `docs/contracts/sidecar_v0.schema.json`
+- Migración inicial SQLite: `storage/migrations/0001_init.sql`
+- Config base: `config/defaults/app.toml`
+
+- Gap analysis y acciones pendientes: `docs/GAP_ANALYSIS_NEXT_ACTIONS.md`
+
+- Plan de evolución a Web Desktop Environment: `docs/WEB_DESKTOP_EVOLUTION_PLAN.md`
+
+- Plan crítico de refactor total por dominios: `docs/REFACTOR_TOTAL_PLAN.md`
+
 - `docs/ARCHITECTURE_HIGH_LEVEL.md` — Arquitectura general
 - `docs/CLI_COMMAND_TREE_AND_PROJECT_STRUCTURE.md` — Estructura del proyecto
 - `docs/PRODUCT_TECHNICAL_SPEC_REWRITE.md` — Especificación técnica
